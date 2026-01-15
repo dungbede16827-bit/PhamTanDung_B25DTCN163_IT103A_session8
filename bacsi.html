@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+  }
+    .header {
+      background-color: rgb(238, 188, 123);
+      text-align: center;
+      overflow: hidden;
+      /* làm full màu */
+  
+    }
+    .header h1 {
+      color: #af5608;
+    }
+    .menu {
+      
+      background-color: #ffddbe;
+      text-align: center;
+      padding: 1px;
+      
+    }
+    a {
+      text-decoration: none;
+      color: #b86d0a;
+       margin: 10px;
+       transition: 2s ease;
+      
+    }
+    a:hover {
+      transform: scaleY(-15px);
+      transform: scaleY(200px);
+      transform: translate(15px);
+      background-color: #af5608;
+      color: #ffffff;
+      border: 1px solid #af5608;
+      border-radius: 4px;
+    }
+    img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        overflow: hidden;
+        display: inline-block;
+    }
+    
+    .doctor-container {
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+    background-color: #fff1de;
+    }
+    
+    .doctor-title {
+         text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 40px;
+        color: #af5608;
+    }
+    .contten {
+         padding: 60px;
+         background-color: #fff1de;
+    }
+    
+    .doctor-card {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 20px 40px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0.1);
+
+        transition: all 0.3s ease;
+        border: 1px solid #eee;
+        
+        flex-direction: row;
+
+
+    }
+    .doctor-card h3 {
+        margin: 0;
+        color: #333;
+        font-size: 1.2;
+    }
+
+    .doctor-card p {
+        color: #666;
+        font-size: 0.9;
+        margin: 5px;
+    }
+    .doctor-card:hover {
+        background-color: #fdf2e9;
+        
+        box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        transform: translateY(-5px) scale(1.05);
+        border-color: #e67e22;
+        
+    }
+    .end {
+      color: #eee;
+      background-color: #af5608;
+      margin: 0px;
+      padding: 10px;
+      text-align: center;
+      font-size: 26;
+      bottom: 0px;
+    }
+
+</style>
+<body>
+    <div class="header">
+    <h1>Đội Ngũ Bác Sĩ Nha Khoa</h1>
+    <p>Chuyên môn cao - Tân tâm - Uy tín hàng đầu</p>
+  </div>
+
+  <div class="menu">
+    <h3> <a href="./demo3.html">Trang Chủ</a> <a href="./gioithieu.html"> Giới Thiệu</a> <a href="./bacsi.html">Bác Sĩ</a></h3>
+  </div>
+
+  <div class="contten">
+    
+
+    
+      <h2 class="doctor-title">Đội ngũ bác sĩ</h2>
+   
+    
+      
+    <div class="doctor-container">
+
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://c0.wallpaperflare.com/preview/685/663/788/adult-doctor-girl-healthcare.jpg" alt="">
+        <h3>BS. Nguyễn Văn A</h3>
+        <p>Chuyên khoa Răng Hàm Mặt</p>
+        <p>10+ năm kinh nghiệm</p>
+      </div>
+    </div>
+
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="">
+        <h3>BS. Trần Thị B</h3>
+        <p>Chuyên chỉnh nha</p>
+        <p>8+ năm kinh nghiệm</p>
+      </div>
+    </div>
+
+    <div class="doctor-card">
+      <div class="doctor-info">
+        <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464" alt="">
+        <h3>BS. Lê Văn C</h3>
+        <p>Nha khoa trẻ em</p>
+        <p>6+ năm kinh nghiệm</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="end">
+      <p> &copy; Trung tâm Nha khoa uy tín</p>
+      <p>Hotline: 0900 111 222</p>
+
+    </div>
+</body>
+</html>
